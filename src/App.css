@@ -1,5 +1,24 @@
+body {
+  background: -webkit-linear-gradient(90deg, #19d868,#73fbd6,#819bdb);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
 .App {
   text-align: center;
+  padding: 20px;
+}
+
+.item-list-container {
+  display: flex;
+  flex-wrap: nowrap;
+  flex-direction: row;
+  justify-content: center;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px;
+  margin: 0 auto;
 }
 
 .App-logo {
